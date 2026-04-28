@@ -1,2 +1,7 @@
-# demo-dr-natalio-l-abbastante
-Demo web para Dr. Natalio L. Abbastante — diseñada por eterlab.
+# Dr. Natalio L. Abbastante
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
